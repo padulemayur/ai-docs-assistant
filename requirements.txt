@@ -1,0 +1,14 @@
+streamlit
+openai
+langchain
+transformers
+sentence-transformers
+PyPDF2
+pdfplumber
+faiss-cpu
+python-dotenv
+pandas
+tqdm
+torch
+numpy
+scikit-learn

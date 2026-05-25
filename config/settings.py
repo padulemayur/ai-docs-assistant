@@ -1,0 +1,3 @@
+APP_NAME = "AI Docs Assistant"
+MAX_TEXT_LENGTH = 5000
+CHUNK_SIZE = 500
